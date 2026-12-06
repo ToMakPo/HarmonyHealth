@@ -10,6 +10,9 @@ import ivTherapyImage from '../../../../assets/images/services/iv_therapy.png'
 import glp1Image from '../../../../assets/images/services/semaglutide_and_tirzepatide.png'
 import microneedlingImage from '../../../../assets/images/services/microneedling.png'
 import exosomesImage from '../../../../assets/images/services/exosomes.png'
+import laserHairRemovalImage from '../../../../assets/images/services/laser_hair_removal.jpg'
+import lumeccaImage from '../../../../assets/images/services/lumecca.png'
+import formaImage from '../../../../assets/images/services/forma.jpg'
 
 const services = [
 	{
@@ -49,6 +52,27 @@ const services = [
         `,
 		imageUrl: exosomesImage,
 		service: 'Microneedling'
+	},
+	{
+		title: 'Laser Hair Removal',
+		description:
+			'A safe and effective way to reduce unwanted hair using advanced laser technology. Our treatments target hair follicles to inhibit future growth, leaving your skin smooth and hair-free.',
+		imageUrl: laserHairRemovalImage,
+		service: 'Laser%20Hair%20Removal'
+	},
+	{
+		title: 'Lumecca - Pigmentation Treatment',
+		description:
+			'A non-invasive laser treatment designed to target and reduce pigmentation, sun spots, and other skin discolorations. Lumecca uses advanced technology to deliver precise energy to the affected areas, promoting a more even skin tone and a brighter complexion.',
+		imageUrl: lumeccaImage,
+		service: 'Laser%20Treatment'
+	},
+	{
+		title: 'Forma - Skin Tightening',
+		description:
+			'A non-invasive radiofrequency treatment designed to tighten and lift the skin, reduce fine lines and wrinkles, and improve overall skin texture. Forma stimulates collagen production, resulting in a firmer, more youthful appearance.',
+		imageUrl: formaImage,
+		service: 'Laser%20Treatment'
 	}
 ]
 
