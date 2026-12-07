@@ -1,6 +1,6 @@
 import './about.styles.scss'
 
-import aboutUsImage from '../../../../assets/images/blue_flowers.jpg'
+import aboutUsImage from '../../../../assets/images/wall_logo.jpg'
 
 function AboutSection() {
 	return (
