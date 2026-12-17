@@ -48,14 +48,17 @@
 
 [data-breakpoint='mobile'] {
 	#about-section {
+		background: red;
 		flex-direction: column;
 		padding: min(2rem, 6vw) !important;
-	}
-	#about-container {
-		flex-direction: column;
-		gap: 2rem 0;
-	}
-	#about-section-text {
-		text-align: center;
+
+		#about-container {
+			flex-direction: column;
+			gap: 2rem 0;
+		}
+
+		#about-section-text {
+			text-align: center;
+		}
 	}
 }

@@ -12,20 +12,29 @@ function AboutSection() {
 
 				<div id='about-section-text'>
 					<h1>
-						About <span>Harmony Health</span>
+						Welcome to <span>Harmony Health</span>
 						<span>Wellness Center</span>
 					</h1>
 					<p>
-						Harmony Health Wellness Center is dedicated to helping clients look and feel their best through a thoughtful balance of
-						health, beauty, and advanced aesthetic care. We specialize in delivering natural-looking results through a personalized
-						approach, combining modern techniques with a comfortable, welcoming environment. Our mission is to enhance confidence
-						and overall wellness through safe, effective, and customized treatments tailored to each individual.
+						At Harmony Health Wellness Center, we believe that feeling your best starts with personalized care that supports your
+						overall health, wellness, and confidence.
 					</p>
 					<p>
-						At Harmony Health, we prioritize client education and individualized care, creating an elevated yet approachable
-						experience where every client feels confident, informed, and cared for. Our team of experienced professionals is
-						committed to supporting your long-term skin health and overall vitality, ensuring that each treatment is designed to
-						complement your unique goals and lifestyle.
+						Founded by a board-certified Family Nurse Practitioner, Harmony brings together family medicine and medical aesthetics
+						in one welcoming environment. We are dedicated to providing compassionate, evidence-based medical care and personalized
+						aesthetic treatments tailored to your individual needs and goals.
+					</p>
+					<p>
+						From preventive healthcare and family medicine to advanced aesthetic treatments, including Botox, laser treatments,
+						microneedling, and skin rejuvenation, our approach is centered on safety, education, and natural-looking results.
+					</p>
+					<p>
+						We believe every patient deserves to feel heard, informed, and comfortable with their healthcare decisions. We take the
+						time to understand your concerns, explain your options, and create a treatment plan that feels right for you.
+					</p>
+					<p>
+						Whether you are focusing on your health, refreshing your appearance, or simply investing in yourself, we are here to
+						support you every step of the way.
 					</p>
 				</div>
 			</div>
